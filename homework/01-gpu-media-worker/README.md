@@ -10,6 +10,8 @@ All 40 images of the run: one row for each prompt, 4 images from one request. Th
 
 ![All 40 images: 10 prompts, 4 images for each prompt](samples/grid.jpg)
 
+The grid is made with [`tools/make_grid.py`](../../tools/make_grid.py).
+
 Time for one image against the number of inference steps:
 
 ![Time for one image vs inference steps](samples/summary.png)

@@ -1,0 +1,267 @@
+{
+ "schema_version": 1,
+ "mode": "endpoint",
+ "startup_s": null,
+ "ready_wait_s": null,
+ "load_s": null,
+ "latency_s": [
+  5.4334,
+  11.5854,
+  6.0784,
+  8.5512,
+  8.0321,
+  19.9744,
+  9.9187,
+  11.6443,
+  13.943,
+  23.7228
+ ],
+ "billable_s": null,
+ "billing_basis": "unavailable",
+ "config": {
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "prompts": [
+   "Vertical 9:16 anime-inspired cartoon illustration of a prehistoric family — father, mother and small child in rough animal-hide tunics, fur wraps tied with leather cords and bone necklaces, barefoot — sitting by a small campfire at sunrise, snow-capped mountains glowing pink behind them, lush green meadow, small deer grazing far in the background, soft cel shading, bright pastel palette, warm cheerful mood, family centered in frame",
+   "Vertical 9:16 bright cartoon anime-style illustration, prehistoric father, mother and little child in stone-age animal-skin clothing with fur trims and leather straps, walking hand in hand through a green valley full of wildflowers, snowy mountain peaks under a clear blue sky, wild horses grazing far in the background, soft cel shading, light airy colors, gentle smiles, family in the center of the frame",
+   "Vertical 9:16 cute anime-inspired cartoon scene, a prehistoric child in a simple hide tunic and fur boots laughing with smiling mother and father in rough fur cloaks and bone jewelry, green meadow, snow-capped mountains and pine forest behind, a few goats on a distant slope in the background, bright sunny day, pastel colors, soft cel shading, heartwarming mood, characters centered",
+   "Vertical 9:16 light anime cartoon illustration of a prehistoric family in stone-age hide clothing and fur wraps at the entrance of a cozy cave on a green hillside, father holding a wooden spear with a stone tip, mother holding the child, view over a valley with snowy mountains, a river and small deer far in the background, soft morning light, pastel palette, clean lines, family centered",
+   "Vertical 9:16 bright cartoon anime-style scene, prehistoric father in a fur-trimmed hide tunic teaching his small child in a leather wrap to fish with a wooden spear in a clear turquoise mountain lake, mother in an animal-skin dress smiling on the shore, snow-capped peaks reflected in the water, green grass, ducks on the far side of the lake in the background, soft cel shading, sunny pastel colors, characters centered",
+   "Vertical 9:16 low-angle anime-inspired cartoon illustration, prehistoric family — father, mother and child in rough animal-hide clothing, fur cloaks and bone necklaces — standing proudly on a grassy hill, huge snowy mountains and fluffy clouds behind them, birds flying in the bright blue sky, a small herd of deer far below in the valley, soft cel shading, bright light colors, epic but friendly mood",
+   "Vertical 9:16 warm anime-style cartoon illustration, a prehistoric family in stone-age fur and leather clothing sitting together on a mossy rock at golden hour, the child on father's shoulders, mother pointing at wild horses crossing the green valley far in the background, snow-capped mountains lit in gold, soft cel shading, gentle pastel palette, peaceful mood, family centered",
+   "Vertical 9:16 cheerful cartoon anime-inspired scene, prehistoric mother and child in animal-skin tunics with fur trims picking berries into a woven basket, father in a hide cloak carrying firewood, bright green forest edge with flowers, snowy mountains in the background, rabbits far in the background, soft cel shading, light pastel colors, cozy happy mood, characters centered",
+   "Vertical 9:16 close-up portrait in bright anime-inspired cartoon style, smiling prehistoric family — father, mother and small child hugging — in rough animal-hide clothing with fur collars and bone-and-tooth necklaces, soft blurred background of green valley, snow-capped mountains and a few deer grazing far away, soft cel shading, big expressive eyes, light pastel colors, warm friendly mood",
+   "Vertical 9:16 whimsical anime cartoon illustration, a prehistoric child in a small hide tunic chasing colorful butterflies in a green meadow, mother and father in stone-age fur and leather clothing laughing behind, a small waterfall and snow-capped mountains in the distance, a few deer far in the background, bright sunny day, soft cel shading, airy pastel colors, characters centered"
+  ],
+  "seed": 7,
+  "n_per_request": 4,
+  "params": {
+   "width": 576,
+   "height": 1024,
+   "num_inference_steps": [
+    20,
+    29,
+    38,
+    47,
+    56,
+    64,
+    73,
+    82,
+    91,
+    100
+   ],
+   "guidance_scale": 4.5,
+   "negative_prompt": ""
+  }
+ },
+ "env": {
+  "driver": null,
+  "cuda": null,
+  "torch": null,
+  "diffusers": null,
+  "peak_vram_gb": null,
+  "gpu": "H100 NVLink"
+ },
+ "assets": [
+  {
+   "file": "asset-000-0.png",
+   "bytes": 843611,
+   "sha256": "0e5e23371bdb1161098ef2cdbe05bd13ed1f63467c0bf9647d3d6671147d9872"
+  },
+  {
+   "file": "asset-000-1.png",
+   "bytes": 952272,
+   "sha256": "bdc87299d1cc7d2f0220ca72ce9ecac233df553efa7d02d0b5efdddace4db6af"
+  },
+  {
+   "file": "asset-000-2.png",
+   "bytes": 854683,
+   "sha256": "c6687f51a2292c3a78550552b6798260ff544ec3962b7b21a5bb3b65178f6043"
+  },
+  {
+   "file": "asset-000-3.png",
+   "bytes": 926027,
+   "sha256": "f8a71321640009e068e6c80505dfb7dc1d1c62734a8d8ae2904c37bea9b55864"
+  },
+  {
+   "file": "asset-001-0.png",
+   "bytes": 805814,
+   "sha256": "7559eb03adac04b28c0aa4629d996ae5d10b2f0c05c24cf259bc26babac6004d"
+  },
+  {
+   "file": "asset-001-1.png",
+   "bytes": 897964,
+   "sha256": "87f3a4f4f9044ff31b965b71257c55972153013397ef81b9ce592cecf74a74be"
+  },
+  {
+   "file": "asset-001-2.png",
+   "bytes": 822335,
+   "sha256": "1ce16f38156cbc61e68a281a4f84eb07fc01c8b7aa5929ad67452f2add930314"
+  },
+  {
+   "file": "asset-001-3.png",
+   "bytes": 930186,
+   "sha256": "21fa6a2de3e880b4429882080bdcd18845e20b124aaefbd72690012d8e1807bf"
+  },
+  {
+   "file": "asset-002-0.png",
+   "bytes": 768164,
+   "sha256": "6d98b293a28bb5fd149bdeda702d08f94a1d0bb20e06a6134ed7aafcad1e56b9"
+  },
+  {
+   "file": "asset-002-1.png",
+   "bytes": 837768,
+   "sha256": "e814eadf2597169cc8b229f650c5de2572d858a927def2b57f46bf6e4511c478"
+  },
+  {
+   "file": "asset-002-2.png",
+   "bytes": 749479,
+   "sha256": "0f9bd7d177acdd40881d1a09f76622df984c75635c33a6b7ec4ec29f712f146e"
+  },
+  {
+   "file": "asset-002-3.png",
+   "bytes": 809518,
+   "sha256": "6172cee7605b0579a90df21ec916dec0be21a33cd38c50da85e49b2e4c107cc7"
+  },
+  {
+   "file": "asset-003-0.png",
+   "bytes": 956250,
+   "sha256": "7cb3753e0b9750840f83841222eabf9357cb529f03aeb52caf45c42990e1d481"
+  },
+  {
+   "file": "asset-003-1.png",
+   "bytes": 983923,
+   "sha256": "4c150d8041cb35c9d2494f30151a551c01fda997150e0619358240235a4ad04f"
+  },
+  {
+   "file": "asset-003-2.png",
+   "bytes": 878247,
+   "sha256": "a3c7c24edb5ced546e28a4112deac0ad72bd96282d06205267a0cbe7acd68640"
+  },
+  {
+   "file": "asset-003-3.png",
+   "bytes": 935982,
+   "sha256": "fe20e89dd92763151c01550d16d39d9acb7a7c4a6815082ff3cffd44bca948a3"
+  },
+  {
+   "file": "asset-004-0.png",
+   "bytes": 804140,
+   "sha256": "fc65c5ef29bcf81cec9ecbade37a7f29dc597ce2ec9b44cf42811e977df9d361"
+  },
+  {
+   "file": "asset-004-1.png",
+   "bytes": 988502,
+   "sha256": "089dc14c01071df935bb1e8f16c39fd5dfd251fcb935aa79a957d05b8e1d6bb0"
+  },
+  {
+   "file": "asset-004-2.png",
+   "bytes": 954874,
+   "sha256": "7358aad45e8ef78c400c66c0445767de8d8f4b67e4492e455eb77b59ff3d71f2"
+  },
+  {
+   "file": "asset-004-3.png",
+   "bytes": 981120,
+   "sha256": "736c3103dadc01c6bcd7cb1c8d3b7ca907cc9ae19c8708d225a34c2c62d192e2"
+  },
+  {
+   "file": "asset-005-0.png",
+   "bytes": 811413,
+   "sha256": "4edb0a9df5b4ab030c5df1d6e6c63597458b9f93e2081c86064bd1c51acf1027"
+  },
+  {
+   "file": "asset-005-1.png",
+   "bytes": 857472,
+   "sha256": "90a9b96ae04c15075e1ff6645eb9915bdd14db6a3f02e4bc8b8758afab658c06"
+  },
+  {
+   "file": "asset-005-2.png",
+   "bytes": 750730,
+   "sha256": "a0f28a547fabecbd0789373878cd0ceb8b56e61511604de131cb4e1f7c09b9ec"
+  },
+  {
+   "file": "asset-005-3.png",
+   "bytes": 855405,
+   "sha256": "009610e727c91cb645ad1fa40e20f88a3fda2399b2ef1aa33ae7829414886f08"
+  },
+  {
+   "file": "asset-006-0.png",
+   "bytes": 673952,
+   "sha256": "de06a48cd51ce236d4069d13e8e6cafaa5691f4c321b21ac92b6ba422b7859de"
+  },
+  {
+   "file": "asset-006-1.png",
+   "bytes": 705997,
+   "sha256": "fc7d53570d21a9c69c41248b95833ceaaf2f38fb05f0d09d2b6b7d5302975c4b"
+  },
+  {
+   "file": "asset-006-2.png",
+   "bytes": 662562,
+   "sha256": "7644d1c3ff8c2e6f508e7293c80eb4b0730d3a42c9931a3c1371a3b977e13dee"
+  },
+  {
+   "file": "asset-006-3.png",
+   "bytes": 603147,
+   "sha256": "5410d147ab64b2859264b4fc3dfb861f04fa2bd8106e2534ef3166d30e76beda"
+  },
+  {
+   "file": "asset-007-0.png",
+   "bytes": 843030,
+   "sha256": "35d4d3ab1790824e9fe7e37ab3e5aae03997c8a05e59c72ff07acdb08d489074"
+  },
+  {
+   "file": "asset-007-1.png",
+   "bytes": 970636,
+   "sha256": "b54e9cf4d9590a47ad428b0f2c8e25e41f1e72a4ede0d5b53bf7e594b6c9a5a9"
+  },
+  {
+   "file": "asset-007-2.png",
+   "bytes": 839496,
+   "sha256": "df792bec9ea851b9027b9d14a5bd6e3260d194bdccdbf6265675d3e8654e475f"
+  },
+  {
+   "file": "asset-007-3.png",
+   "bytes": 840120,
+   "sha256": "d1acf5b646b26b07d341fda6076e8b741f859b2679f587b0d9835b3889bd4410"
+  },
+  {
+   "file": "asset-008-0.png",
+   "bytes": 772687,
+   "sha256": "5e64b60f8cefdb485ffef99d25beb48cbef2cac531e0ac556513aa369fc2bf0b"
+  },
+  {
+   "file": "asset-008-1.png",
+   "bytes": 907496,
+   "sha256": "c4d40e88401d1202591e392e1256c422a3692cc9e5d20f5384500970beebec1d"
+  },
+  {
+   "file": "asset-008-2.png",
+   "bytes": 870186,
+   "sha256": "0c48979941b03d85240df06f9c60aafef2097e4ad372683f1495a0a7807368ec"
+  },
+  {
+   "file": "asset-008-3.png",
+   "bytes": 701025,
+   "sha256": "3dc8d96aff60c8f4fea18744e1ecaccc6ec73027ddb126c1bfde125e4a8a06e1"
+  },
+  {
+   "file": "asset-009-0.png",
+   "bytes": 923590,
+   "sha256": "13c7a4d637e142c2011be84b1161c1bcedb5df7caea773dc4741b8541e1bc42e"
+  },
+  {
+   "file": "asset-009-1.png",
+   "bytes": 1059345,
+   "sha256": "28bb49504d74f1e063ca7e16834ffea2bbc8a3e0116644d96b777eddf0a90122"
+  },
+  {
+   "file": "asset-009-2.png",
+   "bytes": 899102,
+   "sha256": "a22d5d85768cc30e97ca86cb192030c9575074da1fb8c51d758da90b03b7c094"
+  },
+  {
+   "file": "asset-009-3.png",
+   "bytes": 1048491,
+   "sha256": "22be46348cf8049fa9729d43d081cc2e378693a5bf708df258be38cadabdd136"
+  }
+ ],
+ "status": "completed"
+}

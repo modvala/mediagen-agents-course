@@ -6,14 +6,9 @@ My solution for [Homework 1](https://github.com/DataTalksClub/production-ai-agen
 
 ## Samples
 
-Prompt 10, 100 inference steps, 4 images from one request ([all prompts](prompts.txt)):
+All 40 images of the run: one row for each prompt, 4 images from one request. The inference steps increase from 20 (prompt 1) to 100 (prompt 10). Prompts: [`prompts.txt`](prompts.txt).
 
-<p>
-  <img src="samples/asset-009-0.png" width="200" alt="Prompt 10, image 1">
-  <img src="samples/asset-009-1.png" width="200" alt="Prompt 10, image 2">
-  <img src="samples/asset-009-2.png" width="200" alt="Prompt 10, image 3">
-  <img src="samples/asset-009-3.png" width="200" alt="Prompt 10, image 4">
-</p>
+![All 40 images: 10 prompts, 4 images for each prompt](samples/grid.jpg)
 
 Time for one image against the number of inference steps:
 
